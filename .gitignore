@@ -1,0 +1,38 @@
+﻿# Vibration data is not distributed with this repository
+data/
+segments/
+*.csv
+*.npy
+
+# Generated output
+outputs/
+results/
+multi_segment_outputs/
+*.png
+*.pdf
+*.svg
+*.docx
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+venv/
+.venv/
+env/
+
+# Tooling
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
